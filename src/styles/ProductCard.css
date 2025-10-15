@@ -1,0 +1,5 @@
+.pcard { border: 1px solid #ddd; padding: 12px; border-radius: 8px; display:flex; flex-direction:column; gap:8px; align-items:center; }
+.pcard-image { width: 100%; max-width: 160px; height: auto; object-fit:cover; }
+.pcard-title { font-size: 1rem; margin: 0; text-align:center; }
+.pcard-price { margin: 0; font-weight: bold; }
+.pcard-btn { padding: 8px 12px; cursor: pointer; border-radius:6px; }

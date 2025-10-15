@@ -1,0 +1,2 @@
+- Como comprador quiero ver el catálogo para elegir productos.
+- Como administrador quiero gestionar productos.
